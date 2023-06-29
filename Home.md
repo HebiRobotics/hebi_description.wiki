@@ -1,14 +1,5 @@
 # HEBI ROS2 Packages
 
-We provide 4 packages to run a HEBI arm on ROS2:
-
-### hebi_description
-It contains the config files (HRDF and low-level control gains) of the standard HEBI kits, URDF of the standard HEBI kits, meshes of different HEBI components, a python script to convert the HRDF to URDF, and a launch file to view your arm in RViz2.
-
-###
-
----
-
 ## Setting up your HEBI ROS workspace
 
 ```
